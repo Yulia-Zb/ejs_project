@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title><%= data.name %></title>
+  </head>
+  <body>
+    <%- include('partials/header.ejs') %>
+    <div class="breed-wrapper">
+      <div class="breed-card">
+        <h1 class="home-title breed-title"><%= data.name %></h1>
+        <ul>
+          <li class="breed-item"><span>Origin:</span> <%= data.origin || "Not available" %></li>
+          <li class="breed-item"><span>Bred for:</span> <%= data.bred_for || "Not available" %></li>
+          <li class="breed-item">
+            <span>Breed group:</span> <%= data.breed_group || "Not available" %>
+          </li>
+          <li class="breed-item">
+            <span>Life span:</span> <%= data.life_span || "Not available" %>
+          </li>
+          <li class="breed-item">
+            <span>Temperament:</span> <%= data.temperament || "Not available" %>
+          </li>
+          <li class="breed-item">
+            <span>Weight:</span> <%= data.weight && data.weight.metric ? data.weight.metric: "Not available" %> kg
+          </li>
+          <li class="breed-item">
+            <span>Height:</span> <%= data.height && data.height.metric ? data.height.metric: "Not available" %> cm
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>

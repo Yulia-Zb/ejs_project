@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Home Page</title>
+  </head>
+  <body>
+    <%- include('partials/header.ejs') %>
+    <div class="container">
+      <div class="home-wrapper">
+        <img class="home-img" src="<%=  data[0] && data[0].url  %>" alt="Dog image" />
+        <div class="home-content">
+            <h1 class="home-title">Welcome to the world of dogs!</h1>
+            <p class="home-subtitle">
+             Here you can enjoy beautiful photos of dogs from around the world. Browse through adorable images, explore different breeds, and find the one that wins your heart.
+            </p>
+      </div>
+    </div>
+  </body>
+</html>

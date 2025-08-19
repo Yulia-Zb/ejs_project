@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Breeds</title>
+  </head>
+  <body>
+    <%- include('partials/header.ejs') %>
+    <div class="container">
+      <div class="grid">
+        <% breeds.forEach(item => { %>
+        <div class="grid-item">
+          <img src="<%= item.image.url%>" alt="<%= item.name %>" />
+          <a href="/breeds/<%= item.id %>" class="grid-item__btn" href=""><%= item.name %></a>
+        </div>
+        <% }) %>
+      </div>
+    </div>
+  </body>
+</html>
